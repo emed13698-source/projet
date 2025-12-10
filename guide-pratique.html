@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Guide Pratique - Zenal Automobile</title>
+    <link rel="stylesheet" href="guide-pratique.css" />
+  </head>
+
+  <body>
+    <div class="container">
+      <h1 class="title">Guide Pratique</h1>
+
+      <div class="card">
+        <h2>Informations importantes avant d’acheter une voiture</h2>
+        <p>
+          L’achat d’un véhicule est une décision importante. Voici les points
+          essentiels à vérifier :
+        </p>
+        <ul>
+          <li>Comparer les prix entre les différentes marques et modèles</li>
+          <li>Vérifier la consommation de carburant</li>
+          <li>
+            Consulter l’historique d’entretien pour les voitures d’occasion
+          </li>
+          <li>Comparer les coûts d’assurance selon le modèle</li>
+          <li>Tester la voiture avant de finaliser l’achat</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>Comment choisir la voiture idéale ?</h2>
+        <ul>
+          <li>Définir votre budget maximum</li>
+          <li>Déterminer votre besoin : familiale, sportive, économique…</li>
+          <li>Nombre de places nécessaires</li>
+          <li>Choisir entre motorisation essence, diesel ou hybride</li>
+          <li>Vérifier la disponibilité des pièces de rechange</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>
+          Conseils mécaniques pour prolonger la durée de vie de votre voiture
+        </h2>
+        <ul>
+          <li>Changer l’huile moteur régulièrement</li>
+          <li>Vérifier la pression des pneus chaque mois</li>
+          <li>Remplacer les filtres à air et à carburant</li>
+          <li>Examiner les freins tous les 6 mois</li>
+          <li>Éviter de rouler avec le réservoir presque vide</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>Test : Trouvez la voiture qui vous correspond</h2>
+
+        <form id="carTest">
+          <label>Quel type de voiture préférez-vous ?</label>
+          <select id="type">
+            <option value="sport">Sport</option>
+            <option value="famille">Familiale</option>
+            <option value="economique">Économique</option>
+            <option value="suv">SUV</option>
+          </select>
+
+          <label>Combien de chevaux souhaitez-vous ?</label>
+          <select id="puissance">
+            <option value="faible">Moins de 100 ch</option>
+            <option value="moyen">100 - 150 ch</option>
+            <option value="fort">150 - 250 ch</option>
+            <option value="sport">+ 250 ch</option>
+          </select>
+
+          <label>Votre budget maximum :</label>
+          <select id="budget">
+            <option value="bas">Moins de 40 000 DT</option>
+            <option value="moyen">40 000 - 80 000 DT</option>
+            <option value="haut">Plus de 80 000 DT</option>
+          </select>
+
+          <button type="button" onclick="resultat()">
+            Voir la voiture recommandée
+          </button>
+        </form>
+
+        <h3 id="resultBox" class="result"></h3>
+      </div>
+    </div>
+    <script>
+      function resultat() {
+        let type = document.getElementById("type").value;
+        let puissance = document.getElementById("puissance").value;
+        let budget = document.getElementById("budget").value;
+
+        let result = "";
+
+        if (type === "sport") {
+          result =
+            "🔥 Voiture conseillée : BMW M3 / Audi RS3 / Mercedes CLS 63 ";
+        } else if (type === "famille") {
+          result =
+            "👨‍👩‍👧‍👦 Voiture conseillée : Toyota Corolla / VW Passat / Renault Megane";
+        } else if (type === "economique") {
+          result =
+            "💸 Voiture conseillée : Kia Picanto / Hyundai i10 / Fiat Panda";
+        } else if (type === "suv") {
+          result =
+            "🚙 Voiture conseillée : Hyundai Tucson / Kia Sportage / Nissan Qashqai";
+        }
+
+        document.getElementById("resultBox").innerHTML = result;
+      }
+    </script>
+  </body>
+</html>

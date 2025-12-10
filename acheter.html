@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <title>Acheter — Zenal Automobile</title>
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <link rel="stylesheet" href="acheter.css" />
+  </head>
+  <body>
+    <header class="header">
+      <h1 class="brand">
+        <span class="red">Zenal</span> <span class="white">automobile.tn</span>
+      </h1>
+    </header>
+
+    <main class="container">
+      <h2 class="page-title">Formulaire d'achat</h2>
+
+      <div class="car-summary card">
+        <h3>Voiture sélectionnée</h3>
+        <p id="carInfo">Chargement des informations...</p>
+      </div>
+
+      <form id="purchaseForm" class="card">
+        <h3>Vos coordonnées</h3>
+
+        <label>Nom complet</label>
+        <input type="text" id="fullname" name="fullname" required />
+
+        <label>Téléphone</label>
+        <input type="tel" id="phone" name="phone" required />
+
+        <label>Email</label>
+        <input type="email" id="email" name="email" required />
+
+        <label>Adresse</label>
+        <input type="text" id="address" name="address" required />
+
+        <h3>Détails de la voiture</h3>
+
+        <label>Marque</label>
+        <input type="text" id="carBrand" name="carBrand" readonly />
+
+        <label>Modèle</label>
+        <input type="text" id="carModel" name="carModel" readonly />
+
+        <label>Année</label>
+        <input type="text" id="carYear" name="carYear" readonly />
+
+        <label>Kilométrage</label>
+        <input type="text" id="carKm" name="carKm" readonly />
+
+        <label>Prix (TND)</label>
+        <input type="text" id="carPrice" name="carPrice" readonly />
+
+        <label>Caractéristiques</label>
+        <textarea id="carSpec" name="carSpec" readonly></textarea>
+
+        <button type="submit" class="btn-confirm">
+          Envoyer la demande d'achat
+        </button>
+      </form>
+    </main>
+  </body>
+</html>
